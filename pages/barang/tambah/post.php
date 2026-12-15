@@ -220,7 +220,7 @@ function create(): string
         throw $error;
     }
 
-    return 'Barang berhasil ditambahkan dan ditayangkan di katalog.';
+    return 'Barang berhasil ditambahkan!';
 }
 
 function handle(): void
